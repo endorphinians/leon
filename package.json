@@ -86,7 +86,7 @@
     "ajv-formats": "2.1.1",
     "archiver": "5.3.1",
     "async": "3.2.4",
-    "axios": "1.1.2",
+    "axios": "1.8.2",
     "cross-env": "7.0.3",
     "dayjs": "1.11.5",
     "dotenv": "10.0.0",
@@ -103,7 +103,7 @@
     "pretty-ms": "7.0.1",
     "react": "18.2.0",
     "react-dom": "18.2.0",
-    "socket.io": "4.5.2",
+    "socket.io": "4.6.2",
     "socket.io-client": "4.5.2",
     "stt": "1.4.0",
     "tree-kill": "1.2.2"
@@ -141,12 +141,12 @@
     "nodemon": "2.0.19",
     "prettier": "2.8.7",
     "resolve-tspaths": "0.8.8",
-    "semver": "7.3.5",
+    "semver": "7.5.2",
     "shx": "0.3.3",
     "ts-node": "10.9.1",
     "tsc-watch": "6.0.0",
     "tsconfig-paths": "4.1.2",
     "typescript": "5.0.2",
-    "vite": "4.3.5"
+    "vite": "4.5.6"
   }
 }
